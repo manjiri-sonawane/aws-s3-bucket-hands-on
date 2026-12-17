@@ -85,4 +85,4 @@ I also learned the importance of keeping S3 buckets private and avoiding unneces
 
 ---
 
-*Built as part of my AWS and DevOps learning journey at [ClouderWay Academy](https://clouderway.com).*
+*Built as part of my AWS and DevOps learning journey at ClouderWay Academy*
